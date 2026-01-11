@@ -11,8 +11,7 @@ class CarEmailController extends Controller
     public function send(Car $car)
 {
     $emails = [
-        'johncarlomar160@gmail.com',
-        'carlogwapo160@gmail.com',
+        'reggieninozafrapelesores@gmail.com',
     ];
 
     foreach ($emails as $email) {

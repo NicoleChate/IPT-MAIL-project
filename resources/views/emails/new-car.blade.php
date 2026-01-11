@@ -7,7 +7,7 @@
 <body style="font-family: Arial, sans-serif; background-color:#f9fafb; padding:20px;">
 
     <div style="max-width:600px; margin:auto; background:#ffffff; padding:20px; border-radius:8px;">
-        <h2 style="color:#2563eb;">🚗 New Car Added</h2>
+        <h2 style="color:#079300;">🚙💨 Bag ong sakyanan</h2>
 
         <p><strong>Make:</strong> {{ $car->make }}</p>
         <p><strong>Model:</strong> {{ $car->model }}</p>
@@ -25,13 +25,13 @@
         <p>
             <a href="{{ route('cars.show', $car) }}"
                target="_blank"
-               style="display:inline-block; padding:10px 16px; background:#16a34a; color:#ffffff; text-decoration:none; border-radius:6px;">
-                View Car Details
+               style="display:inline-block; padding:10px 16px; background:#797e7b; color:#000000; text-decoration:none; border-radius:6px;">
+                Tan awa dayun ang sakyanan
             </a>
         </p>
 
         <p style="font-size:12px; color:#6b7280; margin-top:20px;">
-            Sent from Car Shop System
+            Sent from Reggie's Car Shop
         </p>
     </div>
 
