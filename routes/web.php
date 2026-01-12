@@ -5,6 +5,9 @@ use App\Http\Controllers\CustomerController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CarEmailController;
+use App\Http\Controllers\AnnouncementController;
+
+
 
 Route::get('/', function () {
     return view('welcome');
@@ -17,6 +20,10 @@ Route::resource('cars', CarController::class);
 Route::resource('customers', CustomerController::class);
 Route::post('/cars/{car}/email', [CarEmailController::class, 'send'])
     ->name('cars.email');
+
+// Announcement routes
+Route::get('/announcements', [AnnouncementController::class, 'create'])->name('announcements.create');
+Route::post('/announcements', [AnnouncementController::class, 'store'])->name('announcements.store');
 
 
 Route::get('/dashboard', function () {
