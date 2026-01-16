@@ -9,7 +9,7 @@
         <p>{{ $announcement['message'] }}</p>
         <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 20px 0;">
         <p style="font-size: 12px; color: #64748b;">
-            Sent from Reggie's Car Shop System on {{ date('F d, Y h:i A') }}
+            Sent from Car Shop System on {{ date('F d, Y h:i A') }}
         </p>
     </div>
 </body>

@@ -10,17 +10,24 @@ class CustomerSeeder extends Seeder
     public function run(): void
     {
         Customer::create([
-            'first_name' => 'John Carlo',
-            'last_name'  => 'Mar',
-            'email'      => 'johncarlomar160@gmail.com',
-            'phone'      => '09703856815'
+            'first_name' => 'Nicole',
+            'last_name'  => 'Naquila',
+            'email'      => 'nicolechatenaquila04@gmail.com',
+            'phone'      => '09944714154'
         ]);
 
         Customer::create([
-            'first_name' => 'Carlo',
-            'last_name'  => 'Gwapo',
-            'email'      => 'carlogwapo160@gmail.com',
-            'phone'      => '09703856814'
+            'first_name' => 'Justine',
+            'last_name'  => 'Martinez',
+            'email'      => 'kyle0232005@gmail.com',
+            'phone'      => '09346579867'
+        ]);
+
+         Customer::create([
+            'first_name' => 'Janziel',
+            'last_name'  => 'Colasito',
+            'email'      => 'colasitojanziel881@gmail.com',
+            'phone'      => '09317035505'
         ]);
 
 
